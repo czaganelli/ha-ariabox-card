@@ -23,5 +23,32 @@ class AriaboxCard extends HTMLElement {
  static getStubConfig(hass){return {entity:Object.keys(hass.states).find(k=>k.startsWith('climate.')&&k.includes('ariabox'))||'',compact:true};}
  static getConfigElement(){return document.createElement('ariabox-card-editor');}
 }
-class AriaboxEditor extends HTMLElement{setConfig(c){this.config=c;this.render();}set hass(h){this._hass=h;this.render();}render(){if(!this.config||!this._hass)return;this.innerHTML='';const picker=document.createElement('ha-entity-picker');picker.hass=this._hass;picker.includeDomains=['climate'];picker.label='Ariabox';picker.value=this.config.entity;picker.addEventListener('value-changed',e=>this.change({entity:e.detail.value}));this.append(picker);const layout=document.createElement('select');for(const [v,n] of [['mini','Mini'],['compact','Compact'],['extended','Estesa']]){const o=document.createElement('option');o.value=v;o.textContent=n;layout.append(o);}layout.value=this.config.layout||(this.config.compact===false?'extended':'compact');layout.onchange=()=>this.change({layout:layout.value,compact:layout.value!=='extended'});this.append(layout);for(const [k,n] of [['power','Potenza istantanea'],['energy','Energia totale'],['pressure','Pressione']]){const p=document.createElement('ha-entity-picker');p.hass=this._hass;p.includeDomains=['sensor'];p.label=n;p.value=this.config[k+'_entity']||'';p.addEventListener('value-changed',e=>this.change({[k+'_entity']:e.detail.value}));this.append(p);}}change(p){this.config={...this.config,...p};this.dispatchEvent(new CustomEvent('config-changed',{detail:{config:this.config},bubbles:true,composed:true}));}}
+class AriaboxEditor extends HTMLElement {
+ setConfig(c){this.config=c;this.render();}
+ set hass(h){this._hass=h;this.render();}
+ render(){
+  if(!this.config||!this._hass)return;
+  if(!this.pickers){
+   this.innerHTML='';
+   this.pickers={};this.layoutButtons={};
+   const addPicker=(key,label,domain)=>{
+    const p=document.createElement('ha-entity-picker');p.includeDomains=[domain];p.label=label;
+    p.addEventListener('value-changed',e=>{const value=e.detail.value||'';if(value!==(this.config[key]||''))this.change({[key]:value});});
+    this.pickers[key]=p;this.append(p);
+   };
+   addPicker('entity','Ariabox','climate');
+   const label=document.createElement('div');label.textContent='Formato della card';label.style.margin='16px 0 8px';this.append(label);
+   const group=document.createElement('div');group.setAttribute('role','group');group.setAttribute('aria-label','Formato della card');group.style.cssText='display:flex;gap:8px;margin-bottom:16px';
+   for(const [v,n] of [['mini','Mini'],['compact','Compact'],['extended','Estesa']]){
+    const b=document.createElement('button');b.type='button';b.textContent=n;b.style.cssText='flex:1;min-height:44px;border:1px solid var(--divider-color);border-radius:8px;font:inherit;cursor:pointer';b.onclick=()=>this.change({layout:v,compact:v!=='extended'});group.append(b);this.layoutButtons[v]=b;
+   }
+   this.append(group);
+   addPicker('power_entity','Potenza istantanea','sensor');addPicker('energy_entity','Energia totale','sensor');addPicker('pressure_entity','Pressione','sensor');
+  }
+  for(const [k,p] of Object.entries(this.pickers)){p.hass=this._hass;if(p.value!==(this.config[k]||''))p.value=this.config[k]||'';}
+  const layout=this.config.layout||(this.config.compact===false?'extended':'compact');
+  for(const [v,b] of Object.entries(this.layoutButtons)){const active=v===layout;b.setAttribute('aria-pressed',String(active));b.style.background=active?'var(--primary-color)':'var(--card-background-color)';b.style.color=active?'var(--text-primary-color,white)':'var(--primary-text-color)';}
+ }
+ change(p){this.config={...this.config,...p};this.render();this.dispatchEvent(new CustomEvent('config-changed',{detail:{config:this.config},bubbles:true,composed:true}));}
+}
 customElements.define('ariabox-card',AriaboxCard);customElements.define('ariabox-card-editor',AriaboxEditor);window.customCards=window.customCards||[];window.customCards.push({type:'ariabox-card',name:'Ariabox Compact Card',description:'Controllo e diagnostica Ariabox'});
