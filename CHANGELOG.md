@@ -1,5 +1,8 @@
 # Changelog
 
+## Non pubblicato
+- Potenza istantanea con due decimali ed energia totale arrotondata all’intero, in tutti i layout; valori originali dei sensori invariati.
+
 ## 1.2.1 — 2026-12-03
 - Layout Mini, Compact ed Estesa selezionabili tramite tre pulsanti persistenti nel configuratore grafico; il menu non viene più ricreato a ogni aggiornamento di Home Assistant.
 - Potenza istantanea ed energia totale sempre visibili, anche a macchina spenta, sopra il compressore e con la stessa formattazione dei sensori diagnostici.
