@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.1 — 2026-12-03
+- Layout Mini, Compact ed Estesa selezionabili tramite tre pulsanti persistenti nel configuratore grafico; il menu non viene più ricreato a ogni aggiornamento di Home Assistant.
+- Potenza istantanea ed energia totale sempre visibili, anche a macchina spenta, sopra il compressore e con la stessa formattazione dei sensori diagnostici.
+- Accesso ai dettagli dei sensori energetici tramite clic; conversione W/Wh in kW/kWh e indicazione dei dati mancanti.
+- Rilevamento delle entità tramite registro dell’integrazione Ariabox e nomi dei sensori della configurazione Modbus nativa; selezione manuale di potenza, energia e pressione.
+- Pulsanti diretti per le velocità di ventilazione supportate, indicatore ON/OFF e bordo verde quando il climate è acceso (non indica necessariamente compressore in funzione).
+- Rimossa la temperatura T1 duplicata dalla diagnostica; mantenuta la temperatura ambiente del climate.
+- Compatibilità con la precedente opzione `compact`.
+- Installazione confermata dall’utente su Home Assistant il 3 dicembre 2026. Non ancora verificato il funzionamento di tutte le combinazioni di entità e layout; logo originale e gauge opzionale non inclusi nel tag 1.2.1.
+
 ## 1.1.1
 - Indicatore di conferma a sinistra del setpoint.
 
