@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.3 — in sviluppo
+## 1.2.3 — candidata al rilascio
 - Uniformati colori del testo e spessore del bordo indipendentemente dallo stato diagnostico; ordine fisso dei cinque comandi HVAC e delle quattro velocità standard, con comandi non supportati disabilitati.
 - Colori uniformi per modalità HVAC e ventilazione attive in tutti i layout e driver.
 - Pulsante ON verde e OFF grigio, basato sullo stato effettivo del climate, indipendente dal compressore.
@@ -8,8 +8,8 @@
 - Corretto il collegamento al sensore di bassa pressione.
 - Funzionamento della precedente interfaccia Samsung confermato dall’utente; modifica grafica ancora da collaudare.
 
-## Non pubblicato
-- Profilo Samsung con selezione del climate e del prefisso dell’unità esterna, associazione dei sensori energetici, pressioni, compressore e diagnostica. Selezione esplicita dell’unità esterna necessaria; collaudo HA non eseguito.
+### Compatibilità e modifiche cumulative da 1.2.1
+- Profilo Samsung con selezione del climate e del prefisso dell’unità esterna, associazione dei sensori energetici, pressioni, compressore e diagnostica. Selezione esplicita dell’unità esterna necessaria; funzionamento della prima versione Samsung confermato dall’utente.
 - Accesso ai dettagli e allo storico nativo HA dai valori climate, compressore, pressioni, diagnostica e singoli sensori delle ventole. I totali calcolati senza entità propria restano non cliccabili.
 - Potenza istantanea con due decimali ed energia totale arrotondata all’intero, in tutti i layout; valori originali dei sensori invariati.
 
