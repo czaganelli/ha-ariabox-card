@@ -1,11 +1,13 @@
-# Ariabox Compact Card 1.2.5
+# Ariabox Compact Card 1.2.6
 
-![ARIABOX](logo.svg)
+![ARIABOX](https://raw.githubusercontent.com/czaganelli/ha-ariabox-card/main/logo.svg)
+
+[![Apri Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=czaganelli&repository=ha-ariabox-card&category=plugin)
 
 Card Lovelace per Ariabox, Modbus nativo e Samsung, con interfaccia comune e layout Mini, Compact ed Estesa.
 
 ## Installazione
-In HACS aggiungere `czaganelli/ha-ariabox-card` come repository personalizzato Dashboard. Installare la release 1.2.5 quando pubblicata e ricaricare il browser. Risorsa JavaScript module: `/hacsfiles/ha-ariabox-card/ariabox-card.js`.
+Nel Marketplace (categoria Dashboard) aggiungere `czaganelli/ha-ariabox-card` come repository personalizzato Dashboard. Installare la release 1.2.6 quando pubblicata e ricaricare il browser. Risorsa JavaScript module: `/hacsfiles/ha-ariabox-card/ariabox-card.js`.
 
 ```yaml
 type: custom:ariabox-card
