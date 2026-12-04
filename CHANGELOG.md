@@ -1,3 +1,6 @@
+## 1.2.13 — candidata al rilascio
+- Effetto hover sui comandi: tonalità leggera del colore della funzione, luminosità sui pulsanti attivi, esclusi i disabilitati.
+
 ## 1.2.12 — candidata al rilascio
 - Modalità HVAC e ON/OFF aggiornati visivamente al clic, come la velocità ventola e il setpoint.
 - Attesa di conferma visibile; ripristino dello stato reale e messaggio dopo 15 secondi o errore.
