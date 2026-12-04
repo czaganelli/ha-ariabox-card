@@ -1,3 +1,7 @@
+## 1.2.14
+- Aggiornamento incrementale del DOM: conserva i pulsanti durante gli aggiornamenti dei sensori, evitando di riavviare l'effetto hover.
+- Colori, layout e transizione invariati. Sintassi verificata; collaudo browser necessario.
+
 ## 1.2.13 — candidata al rilascio
 - Effetto hover sui comandi: tonalità leggera del colore della funzione, luminosità sui pulsanti attivi, esclusi i disabilitati.
 
