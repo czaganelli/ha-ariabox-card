@@ -1,6 +1,8 @@
 # Changelog
 
 ## 1.2.3 — in sviluppo
+- Colori uniformi per modalità HVAC e ventilazione attive in tutti i layout e driver.
+- Pulsante ON verde e OFF grigio, basato sullo stato effettivo del climate, indipendente dal compressore.
 - Allineata la pressione Samsung alla colonna centrale del layout Ariabox; stato compressore nella terza colonna in assenza delle ventole.
 - Corretto il collegamento al sensore di bassa pressione.
 - Funzionamento della precedente interfaccia Samsung confermato dall’utente; modifica grafica ancora da collaudare.
