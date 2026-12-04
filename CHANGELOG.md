@@ -1,9 +1,9 @@
 # Changelog
 
 ## 1.2.7 — candidata al rilascio
-- Layout Compact più denso: margini, separatori, pulsanti e logo ridotti; modalità attiva indicata dal pulsante colorato.
-- Obiettivo riduzione altezza 40%, da misurare su Home Assistant.
-- Mini ed Estesa invariati; nessuna modifica YAML.
+- Compact: 8 colonne su 12 nelle plance Sezioni, circa -33% in larghezza; altezza sostanzialmente invariata.
+- Sintassi JS verificata; collaudo grafico da eseguire.
+- Le card esistenti possono richiedere ridimensionamento manuale.
 
 ## 1.2.6 — candidata al rilascio
 - Maschera logo con dimensioni esplicite e proprietà CSS separate.
