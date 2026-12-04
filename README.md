@@ -32,3 +32,5 @@ Il prefisso associa i sensori Samsung; verificare la corrispondenza fisica tra c
 
 ## Collaudo
 Sintassi JavaScript verificata. Collaudo finale Home Assistant da eseguire. Gauge opzionale non incluso. Logo incorporato nella card; icona catalogo HACS non verificata.
+
+Logo verticale originale: maschera CSS con `--primary-text-color`, senza riquadro di sfondo. Verifica sintattica JS superata; resa grafica da collaudare.
