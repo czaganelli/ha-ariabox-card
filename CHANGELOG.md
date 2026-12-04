@@ -1,6 +1,7 @@
 # Changelog
 
 ## 1.2.3 — in sviluppo
+- Uniformati colori del testo e spessore del bordo indipendentemente dallo stato diagnostico; ordine fisso dei cinque comandi HVAC e delle quattro velocità standard, con comandi non supportati disabilitati.
 - Colori uniformi per modalità HVAC e ventilazione attive in tutti i layout e driver.
 - Pulsante ON verde e OFF grigio, basato sullo stato effettivo del climate, indipendente dal compressore.
 - Allineata la pressione Samsung alla colonna centrale del layout Ariabox; stato compressore nella terza colonna in assenza delle ventole.
