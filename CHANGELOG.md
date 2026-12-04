@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.6 — candidata al rilascio
+- Maschera logo con dimensioni esplicite e proprietà CSS separate.
+- Logo nel README tramite URL assoluto e link Marketplace.
+- Anteprima nel selettore card abilitata; collaudo grafico da eseguire.
+- Nessuna chiave icona non documentata in hacs.json.
+
 ## 1.2.5 — candidata al rilascio
 - Logo ARIABOX comune incorporato nella card e nel README, con A stilizzata e scritta originale sottostante, fondo trasparente e colore del tema.
 - Verifica sintattica JavaScript superata; collaudo grafico da eseguire.
