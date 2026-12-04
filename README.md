@@ -14,3 +14,15 @@ Test: sintassi JavaScript verificata con Node; non testata in Home Assistant rea
 
 ## v1.1.1
 Indicatore Attesa di conferma a sinistra del setpoint, senza riga aggiuntiva. Logica dei comandi invariata. Layout non collaudato su Home Assistant.
+
+
+## Profilo Samsung (versione in sviluppo)
+Selezionare Samsung nel configuratore e scegliere l’unità esterna associata al climate. Esempio:
+```yaml
+type: custom:ariabox-card
+entity: climate.1
+driver: samsung
+outdoor_unit: outdoor_unit_11_01_00
+layout: compact
+```
+Il prefisso associa i sensori Samsung; verificare la corrispondenza fisica tra climate e unità esterna. I sensori energetici possono essere selezionati manualmente. Il profilo non è ancora collaudato su Home Assistant.
