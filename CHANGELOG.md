@@ -1,6 +1,7 @@
 # Changelog
 
 ## Non pubblicato
+- Accesso ai dettagli e allo storico nativo HA dai valori climate, compressore, pressioni, diagnostica e singoli sensori delle ventole. I totali calcolati senza entità propria restano non cliccabili.
 - Potenza istantanea con due decimali ed energia totale arrotondata all’intero, in tutti i layout; valori originali dei sensori invariati.
 
 ## 1.2.1 — 2026-12-03
