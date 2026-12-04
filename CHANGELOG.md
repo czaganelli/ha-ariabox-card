@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3 — in sviluppo
+- Allineata la pressione Samsung alla colonna centrale del layout Ariabox; stato compressore nella terza colonna in assenza delle ventole.
+- Corretto il collegamento al sensore di bassa pressione.
+- Funzionamento della precedente interfaccia Samsung confermato dall’utente; modifica grafica ancora da collaudare.
+
 ## Non pubblicato
 - Profilo Samsung con selezione del climate e del prefisso dell’unità esterna, associazione dei sensori energetici, pressioni, compressore e diagnostica. Selezione esplicita dell’unità esterna necessaria; collaudo HA non eseguito.
 - Accesso ai dettagli e allo storico nativo HA dai valori climate, compressore, pressioni, diagnostica e singoli sensori delle ventole. I totali calcolati senza entità propria restano non cliccabili.
