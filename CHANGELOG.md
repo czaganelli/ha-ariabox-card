@@ -1,3 +1,6 @@
+## 1.2.10 — candidata al rilascio
+- Etichetta Samsung abbreviata da Stato compressore a Stato, senza modifiche ai valori o ai caratteri.
+
 ## 1.2.9 — candidata al rilascio
 - Pressione alta/bassa sulla stessa riga, unità comune solo alla fine quando identica.
 - Ripristinata la dimensione del carattere dei valori diagnostici; nessuna riduzione automatica.
