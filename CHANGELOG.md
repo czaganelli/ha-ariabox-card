@@ -1,3 +1,7 @@
+## 1.2.16
+- Indicatore Attesa di conferma su una sola riga accanto a ON/OFF; timeout invariato a 30 secondi.
+- Sintassi verificata; resa su card strette da collaudare.
+
 ## 1.2.15
 - Indicatore Attesa di conferma a sinistra del pulsante ON/OFF.
 - Timeout di conferma di temperatura, modalità, accensione e ventola aumentato a 30 secondi.
