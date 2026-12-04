@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.5 — candidata al rilascio
+- Logo ARIABOX comune incorporato nella card e nel README, con scritta originale e fondo blu scuro.
+- Verifica sintattica JavaScript superata; collaudo grafico da eseguire.
+- Icona catalogo HACS non verificata.
+
 ## 1.2.3 — candidata al rilascio
 - Uniformati colori del testo e spessore del bordo indipendentemente dallo stato diagnostico; ordine fisso dei cinque comandi HVAC e delle quattro velocità standard, con comandi non supportati disabilitati.
 - Colori uniformi per modalità HVAC e ventilazione attive in tutti i layout e driver.
