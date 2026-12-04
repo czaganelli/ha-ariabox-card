@@ -1,4 +1,4 @@
-const modes={off:['power','Spento'],heat:['fire','Riscaldamento'],cool:['snowflake','Raffreddamento'],dry:['water-percent','Deumidificazione'],fan_only:['fan','Ventilazione'],auto:['autorenew','Automatico']};
+const modes={off:['power','Spento'],heat:['fire','Riscaldamento'],cool:['snowflake','Raffreddamento'],dry:['water-percent','Deumidificazione'],fan_only:['fan','Ventilazione'],auto:['autorenew','Automatico'],heat_cool:['autorenew','Automatico']};
 const decimal=v=>v==null||v===''||!Number.isFinite(Number(v))?'—':Number(v).toLocaleString('it-IT',{minimumFractionDigits:1,maximumFractionDigits:1});
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 class AriaboxCard extends HTMLElement {
