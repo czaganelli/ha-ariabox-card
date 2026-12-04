@@ -1,7 +1,7 @@
 # Changelog
 
 ## 1.2.5 — candidata al rilascio
-- Logo ARIABOX comune incorporato nella card e nel README, con scritta originale e fondo blu scuro.
+- Logo ARIABOX comune incorporato nella card e nel README, con A stilizzata e scritta originale sottostante, fondo trasparente e colore del tema.
 - Verifica sintattica JavaScript superata; collaudo grafico da eseguire.
 - Icona catalogo HACS non verificata.
 
@@ -36,3 +36,5 @@
 
 ## 1.0.0
 - Versione iniziale della card compatta.
+
+Logo verticale originale: maschera CSS con `--primary-text-color`, senza riquadro di sfondo. Verifica sintattica JS superata; resa grafica da collaudare.
