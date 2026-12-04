@@ -1,9 +1,11 @@
-# Ariabox Compact Card 1.2.3
+# Ariabox Compact Card 1.2.5
+
+![ARIABOX](logo.svg)
 
 Card Lovelace per Ariabox, Modbus nativo e Samsung, con interfaccia comune e layout Mini, Compact ed Estesa.
 
 ## Installazione
-In HACS aggiungere `czaganelli/ha-ariabox-card` come repository personalizzato Dashboard. Installare la release 1.2.3 quando pubblicata e ricaricare il browser. Risorsa JavaScript module: `/hacsfiles/ha-ariabox-card/ariabox-card.js`.
+In HACS aggiungere `czaganelli/ha-ariabox-card` come repository personalizzato Dashboard. Installare la release 1.2.5 quando pubblicata e ricaricare il browser. Risorsa JavaScript module: `/hacsfiles/ha-ariabox-card/ariabox-card.js`.
 
 ```yaml
 type: custom:ariabox-card
@@ -29,4 +31,4 @@ layout: compact
 Il prefisso associa i sensori Samsung; verificare la corrispondenza fisica tra climate e unità esterna. I sensori energetici possono essere selezionati manualmente. Il primo profilo Samsung è stato provato dall’utente; il nuovo allineamento grafico resta da collaudare.
 
 ## Collaudo
-Sintassi JavaScript verificata. Collaudo finale Home Assistant da eseguire. Gauge opzionale e logo originale non inclusi.
+Sintassi JavaScript verificata. Collaudo finale Home Assistant da eseguire. Gauge opzionale non incluso. Logo incorporato nella card; icona catalogo HACS non verificata.
