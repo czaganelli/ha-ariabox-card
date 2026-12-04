@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.7 — candidata al rilascio
+- Layout Compact più denso: margini, separatori, pulsanti e logo ridotti; modalità attiva indicata dal pulsante colorato.
+- Obiettivo riduzione altezza 40%, da misurare su Home Assistant.
+- Mini ed Estesa invariati; nessuna modifica YAML.
+
 ## 1.2.6 — candidata al rilascio
 - Maschera logo con dimensioni esplicite e proprietà CSS separate.
 - Logo nel README tramite URL assoluto e link Marketplace.
