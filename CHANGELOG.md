@@ -1,3 +1,8 @@
+## 1.2.12 — candidata al rilascio
+- Modalità HVAC e ON/OFF aggiornati visivamente al clic, come la velocità ventola e il setpoint.
+- Attesa di conferma visibile; ripristino dello stato reale e messaggio dopo 15 secondi o errore.
+- Layout invariato; sintassi verificata, test runtime necessario.
+
 ## 1.2.11 — candidata al rilascio
 - Evitata la ricostruzione della card durante la pressione dei pulsanti.
 - Velocità ventola evidenziata subito, con conferma da Home Assistant e ripristino dopo 15 secondi se non confermata o in caso di errore.
