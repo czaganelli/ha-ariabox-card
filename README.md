@@ -39,10 +39,13 @@ layout: compact
 Verificare l'associazione fisica dell'unità esterna. Il mapping `entities:` permette di indicare manualmente gli ID dei sensori, con chiavi come `30014`, `32016`, `fan_1_3`, `fan_1_10`, `fan_1_17`, `fan_1_31`, `fan_1_reset`, `fan_total_power`.
 
 ## Diagnostica e limiti
-Verde: codice allarme zero; rosso: non zero; grigio: dato mancante. Non costituisce certificazione del funzionamento. Comandi non supportati disabilitati. Le funzionalità pubblicate sono state provate dall'utente su Home Assistant reale.
+Verde: codice allarme zero; rosso: non zero; grigio: dato mancante. Non costituisce certificazione del funzionamento. Comandi non supportati disabilitati. Le funzionalità pubblicate sono state provate dall'utente su più impianti Home Assistant reali.
 
 ## Progetti collegati
 [Ariabox Modbus](https://github.com/czaganelli/ha-ariabox) · [Smart Scheduler](https://github.com/czaganelli/ha-ariabox-smart-scheduler) · [Changelog](CHANGELOG.md)
 
 ## Collaudo continuo
-Le nuove funzionalità vengono provate dall'utente sul proprio impianto Home Assistant. Le anomalie riscontrate vengono segnalate per la correzione nelle versioni successive. Il collaudo non implica l'assenza di difetti o la compatibilità universale.
+Le nuove funzionalità vengono provate dall'utente su più impianti Home Assistant. Le anomalie riscontrate vengono segnalate per la correzione nelle versioni successive. Il collaudo non implica l'assenza di difetti o la compatibilità universale.
+
+## Obiettivo del progetto
+Sviluppare una soluzione riutilizzabile su impianti differenti, evitando configurazioni specifiche di un singolo sito. Privilegiare entità standard Home Assistant, parametri configurabili, compatibilità retroattiva e diagnostica. L'estensione a nuovi modelli e profili generici è un obiettivo di sviluppo, non una garanzia di compatibilità con qualsiasi dispositivo.
