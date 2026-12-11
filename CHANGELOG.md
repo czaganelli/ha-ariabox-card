@@ -1,3 +1,120 @@
+# Changelog
+
+Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
+
+## 1.2.17 — 2026-12-08
+
+Supporto Ariabox Legacy automatico o driver: legacy. Riconoscimento unique ID legacy e alias YAML per allarmi e reset ventole. Nasconde diagnostica compressore non disponibile; pressione aria e consumi. Layout e logo invariati. Compatibilità hardware da collaudare.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.17)
+
+## 1.2.16 — 2026-12-04
+
+## 1.2.16
+- Indicatore Attesa di conferma su una sola riga accanto a ON/OFF; timeout invariato a 30 secondi.
+- Sintassi verificata; resa su card strette da collaudare.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.16)
+
+## 1.2.15 — 2026-12-04
+
+## 1.2.15
+- Indicatore Attesa di conferma a sinistra del pulsante ON/OFF.
+- Timeout di conferma di temperatura, modalità, accensione e ventola aumentato a 30 secondi.
+- Sintassi verificata; collaudo grafico da eseguire.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.15)
+
+## 1.2.14 — 2026-12-04
+
+## 1.2.14
+- Aggiornamento incrementale del DOM: conserva i pulsanti durante gli aggiornamenti dei sensori, evitando di riavviare l'effetto hover.
+- Colori, layout e transizione invariati. Sintassi verificata; collaudo browser necessario.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.14)
+
+## 1.2.13 — 2026-12-04
+
+- Effetto hover sui comandi: tonalità leggera del colore della funzione, luminosità sui pulsanti attivi, esclusi i disabilitati.
+
+Sintassi JavaScript verificata. Collaudo grafico da eseguire.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.13)
+
+## 1.2.12 — 2026-12-04
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.12)
+
+## 1.2.11 — 2026-12-04
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.11)
+
+## 1.2.10 — 2026-12-04
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.10)
+
+## 1.2.9 — 2026-12-04
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.9)
+
+## 1.2.8 — 2026-12-04
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.8)
+
+## 1.2.7 — 2026-12-04
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.7)
+
+## 1.2.6 — 2026-12-04
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.6)
+
+## 1.2.5 — 2026-12-04
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.5)
+
+## 1.2.2 — 2026-12-04
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.2)
+
+## 1.2.1 — 2026-12-03
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.1)
+
+## 1.2.0 — 2026-12-03
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.0)
+
+## v1.1.0 — 2026-12-01
+
+Note di release non disponibili.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/v1.1.0)
+
+## Storico precedente (testo originale conservato)
+
 ## 1.2.16
 - Indicatore Attesa di conferma su una sola riga accanto a ON/OFF; timeout invariato a 30 secondi.
 - Sintassi verificata; resa su card strette da collaudare.
