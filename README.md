@@ -20,14 +20,27 @@ Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per 
 ## Installazione
 Aggiungere https://github.com/czaganelli/ha-ariabox-card come repository personalizzato Dashboard nel gestore disponibile. Installare la release, ricaricare il browser e verificare la risorsa JavaScript module `/hacsfiles/ha-ariabox-card/ariabox-card.js`.
 
-## Esempi
+## Esempi di configurazione Lovelace
+
+**Ariabox attuale — Compact**, da inserire nell'editor YAML di una card:
+
 ```yaml
 type: custom:ariabox-card
 entity: climate.ariabox_01
 layout: compact
 ```
 
-Per Legacy si può aggiungere `driver: legacy`. Per Samsung:
+**Ariabox Legacy — Mini** (se il riconoscimento automatico non individua il modello):
+
+```yaml
+type: custom:ariabox-card
+entity: climate.ariabox_legacy
+driver: legacy
+layout: mini
+```
+
+**Samsung — Compact**, con unità esterna associata:
+
 ```yaml
 type: custom:ariabox-card
 entity: climate.1
@@ -36,7 +49,13 @@ outdoor_unit: outdoor_unit_11_01_00
 layout: compact
 ```
 
-Verificare l'associazione fisica dell'unità esterna. Il mapping `entities:` permette di indicare manualmente gli ID dei sensori, con chiavi come `30014`, `32016`, `fan_1_3`, `fan_1_10`, `fan_1_17`, `fan_1_31`, `fan_1_reset`, `fan_total_power`.
+Sostituire gli `entity_id` e l'identificatore dell'unità esterna con quelli della propria installazione. La card supporta anche `layout: extended`.
+
+### Utilizzo con il driver 0.5.5
+
+Le nuove entità Modbus generiche della [versione 0.5.5](https://github.com/czaganelli/ha-ariabox/releases/tag/0.5.5) sono normali sensori, sensori binari e switch Home Assistant. Possono essere visualizzati in una card Entità standard; la Ariabox Card continua invece a richiedere un'entità `climate` compatibile. Le periferiche aggiuntive non creano automaticamente un nuovo `climate`.
+
+Per associare la diagnostica manualmente a un climate esistente si può utilizzare il mapping `entities:`, con chiavi supportate come `30014`, `32016`, `fan_1_3`, `fan_1_10`, `fan_1_17`, `fan_1_31`, `fan_1_reset`, `fan_total_power`. Verificare sempre le entità effettive prima di inserirle.
 
 ## Diagnostica e limiti
 Verde: codice allarme zero; rosso: non zero; grigio: dato mancante. Non costituisce certificazione del funzionamento. Comandi non supportati disabilitati. Le funzionalità pubblicate sono state provate dall'utente su più impianti Home Assistant reali.
