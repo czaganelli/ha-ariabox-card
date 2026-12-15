@@ -2,6 +2,15 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.2.18 — 2026-12-15
+
+- **Reset pressione Legacy:** pulsante compatto «R» affiancato al valore della pressione nei layout Compact ed Estesa, solo per Ariabox Legacy e solo quando l'entità `pressure_reset` è disponibile.
+- Il pulsante risolve automaticamente `switch.reset_pressione_ariabox_XX` o l'entità registrata tramite unique ID; richiede una conferma e invia una sola chiamata `switch.turn_on`. Il valore letto dal sensore pressione resta la fonte di verità; nessun azzeramento fittizio nella card.
+- Nessun pulsante su Ariabox attuali, Samsung o altri driver; il layout Mini (che non visualizza la pressione) resta invariato. Nessuna modifica alle azioni di reset delle ventole.
+- Migliorata la compatibilità del riconoscimento pressione/reset Legacy e la sincronizzazione incrementale dei pulsanti. Stato e stile da collaudare nel browser.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.18)
+
 ## 1.2.17 — 2026-12-08
 
 Supporto Ariabox Legacy automatico o driver: legacy. Riconoscimento unique ID legacy e alias YAML per allarmi e reset ventole. Nasconde diagnostica compressore non disponibile; pressione aria e consumi. Layout e logo invariati. Compatibilità hardware da collaudare.
