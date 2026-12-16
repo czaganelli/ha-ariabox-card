@@ -2,12 +2,13 @@
 
 ![ARIABOX](logo.svg)
 
-Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Release documentata: **1.2.18**.
+Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Release documentata: **1.2.19**.
 
 ## Funzionalità
 - Layout Mini, Compact ed Estesa.
 - Accensione/spegnimento, setpoint, modalità HVAC e ventilazione del climate.
 - Diagnostica compressore, pressioni, consumi istantanei e totali secondo le entità disponibili.
+- Sbrinamento: indicatore **Sì/No** al posto di 0/1 e, per le Ariabox attuali con driver Modbus 0.5.21+, data e ora dell'ultimo sbrinamento osservato; salvate dal driver e recuperate dopo i riavvii.
 - Monitoraggio ventole, giri, consumi, allarmi e reset manuale con conferma; nessuna regolazione diretta dei motori aggiuntivi.
 - Individuazione automatica delle entità tramite registro e unique ID; mapping manuale opzionale.
 - Riconoscimento Legacy e alias YAML; diagnostica compressore assente nascosta.

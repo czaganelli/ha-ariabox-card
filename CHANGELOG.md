@@ -2,6 +2,15 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.2.19 — 2026-12-16
+
+- Nella sezione diagnostica delle **Ariabox attuali**, lo stato **Sbrinamento** mostra **Sì/No** invece di 1/0, senza cambiare il sensore Modbus originale.
+- Nuova riga **Ultimo sbrinamento** con data e ora locali (formato italiano), se disponibile il sensore timestamp `last_defrost` introdotto con Ariabox Modbus **0.5.21**.
+- Il timestamp è registrato dall'integrazione al verificarsi di un evento 0→1 e persiste ai riavvii. Non si inventano ore da valori 0/1; finché manca una registrazione viene visualizzato «—».
+- Ariabox Legacy e Samsung rimangono invariati; nessuna modifica a layout e comandi di controllo.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.19)
+
 ## 1.2.18 — 2026-12-15
 
 - **Reset pressione Legacy:** pulsante compatto «R» affiancato al valore della pressione nei layout Compact ed Estesa, solo per Ariabox Legacy e solo quando l'entità `pressure_reset` è disponibile.
