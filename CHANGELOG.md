@@ -2,6 +2,16 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.2.21 — 2026-12-19
+
+- **Forzatura manuale più compatta:** pulsante `Man.` accanto all'ON/OFF al posto della scritta Manuale.
+- Durante la forzatura, il tempo residuo viene mostrato solo nel formato `h:mm` (esempio `1:35`); per una durata indefinita compare il simbolo `∞`.
+- **Termina** è affiancato al tempo residuo sulla stessa riga, senza una seconda riga descrittiva.
+- Le cinque durate (1, 2, 4, 8 ore, senza scadenza) e l'integrazione Smart Scheduler 0.2.9 restano invariate.
+- Nessun cambiamento ai comandi climate, ai sensori o alle statistiche.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.21)
+
 ## 1.2.20 — 2026-12-19
 
 - Pulsante **Manuale** accanto all'ON/OFF della Ariabox Card, disponibile nei layout Compact ed Estesa quando lo Scheduler riconosce la macchina.
