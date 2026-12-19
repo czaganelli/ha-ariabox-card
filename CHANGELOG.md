@@ -2,6 +2,13 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.2.22 — 2026-12-19
+
+- **Mantenimento** mostrato subito a sinistra del pulsante ON/OFF nei tre layout quando la protezione vacanze dello Smart Scheduler è effettivamente applicabile alla macchina.
+- Rilevamento tramite stato attivo Scheduler, chiusura, stagione inverno, impostazioni gruppo e assenza di forzatura manuale; niente falsi positivi basati sulla sola temperatura.
+- Nessuna modifica ai comandi delle macchine, ai sensori, alla gestione manuale o allo storico.
+- Collaudo visuale in Home Assistant ancora da eseguire.
+
 ## 1.2.21 — 2026-12-19
 
 - **Forzatura manuale più compatta:** pulsante `Man.` accanto all'ON/OFF al posto della scritta Manuale.
