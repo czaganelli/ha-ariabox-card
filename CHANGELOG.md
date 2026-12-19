@@ -2,14 +2,14 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
-## 1.2.24 — IN PREPARAZIONE (non pubblicata)
+## 1.2.24 — 2026-12-19
 
 - Sostituito l'indicatore «Mantenimento» con **«Stby»** immediatamente prima di ON/OFF in Mini, Compact ed Estesa.
 - Lettura dello stato per unità fornito dallo Smart Scheduler 0.2.11, con dettaglio del motivo quando la modalità vacanze non è attiva. Compatibilità mantenuta con i sensori della 0.2.10.
 - Risoluzione dello Scheduler migliorata quando più integrazioni gestiscono gruppi contenenti la stessa entità.
 - Tooltip del pulsante ON/OFF arricchito con lo stato diagnostico di Stby (es. «protezione vacanze disabilitata»), utile per distinguere anomalie delle Legacy da impostazioni di gruppo.
 - Spazio riservato al testo breve «Stby» per evitare che venga compresso nelle card compatte.
-- Nessun cambiamento ai comandi climate/Modbus, agli entity_id o allo storico. Collaudo sulle Legacy necessario prima del rilascio.
+- Nessun cambiamento ai comandi climate/Modbus, agli entity_id o allo storico. Collaudo sulle Legacy ancora necessario.
 
 ## 1.2.23 — 2026-12-19
 
