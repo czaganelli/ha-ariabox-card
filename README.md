@@ -2,7 +2,26 @@
 
 ![ARIABOX](logo.svg)
 
-Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Release documentata: **1.2.19**.
+Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Release documentata: **1.2.20**.
+
+## Forzatura manuale individuale — 1.2.20
+
+Il pulsante **Manuale** è visibile accanto all'ON/OFF quando
+l'Ariabox appartiene a un gruppo dello Smart Scheduler 0.2.9+.
+La card offre le durate **1, 2, 4, 8 ore** oppure **Senza
+scadenza** e usa il setpoint attuale della macchina.
+
+Dopo l'accensione mostra **MANUALE** e il tempo rimanente;
+**Termina** restituisce la singola macchina allo Scheduler.
+Le altre Ariabox del gruppo continuano la programmazione.
+Il conteggio alla rovescia è visualizzato in base alla scadenza
+salvata dallo Scheduler: può aggiornarsi alla successiva
+notifica di Home Assistant.
+
+Richiede lo Scheduler in controllo automatico e senza blocco
+energetico, chiusura o Solo monitoraggio; in tali condizioni
+il comando è disabilitato. La forzatura non è disponibile se
+non esiste il sensore di riepilogo dello Scheduler.
 
 ## Funzionalità
 - Layout Mini, Compact ed Estesa.

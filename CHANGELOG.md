@@ -2,6 +2,17 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.2.20 — 2026-12-19
+
+- Pulsante **Manuale** accanto all'ON/OFF della Ariabox Card, disponibile nei layout Compact ed Estesa quando lo Scheduler riconosce la macchina.
+- Scelta rapida **1, 2, 4, 8 ore** o **Senza scadenza**, avvio e terminazione tramite i servizi `ariabox_scheduler.manual_start` / `manual_stop`.
+- Indicatore MANUALE con scadenza o durata indefinita, pulsante Termina, messaggi di errore in caso di blocco del comando.
+- La card non modifica direttamente il controllo di gruppo: il coordinamento avviene nello Smart Scheduler 0.2.9.
+- Nessun cambiamento a registri, climate, sensori, statistiche o comandi ordinari.
+- Necessario collaudo operativo con una sola unità.
+
+[Release](https://github.com/czaganelli/ha-ariabox-card/releases/tag/1.2.20)
+
 ## 1.2.19 — 2026-12-16
 
 - Nella sezione diagnostica delle **Ariabox attuali**, lo stato **Sbrinamento** mostra **Sì/No** invece di 1/0, senza cambiare il sensore Modbus originale.
