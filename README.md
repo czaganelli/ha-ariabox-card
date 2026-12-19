@@ -2,7 +2,16 @@
 
 ![ARIABOX](logo.svg)
 
-Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Release documentata: **1.2.20**.
+Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Release documentata: **1.2.21**.
+
+## Comandi manuali compatti — 1.2.21
+
+Accanto all'ON/OFF il controllo individuale è identificato come
+**Man.**. Durante la forzatura il tempo residuo appare nel formato
+`h:mm` (es. `1:35`) e il pulsante **Termina** compare accanto
+al timer. In caso di durata senza scadenza il timer mostra `∞`.
+La riga descrittiva separata è rimossa; quando non è attiva
+alcuna forzatura, premere **Man.** per selezionare la durata.
 
 ## Forzatura manuale individuale — 1.2.20
 
