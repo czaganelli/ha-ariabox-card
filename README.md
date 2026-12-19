@@ -2,7 +2,19 @@
 
 ![ARIABOX](logo.svg)
 
-Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Release documentata: **1.2.21**.
+Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione nel ramo main: **1.2.22**.
+
+## Indicatore vacanze: Mantenimento — 1.2.22
+
+Nella riga superiore dei layout Mini, Compact ed Esteso appare
+**Mantenimento** immediatamente prima del pulsante ON/OFF quando
+lo Smart Scheduler è attivo, è in stagione invernale, una chiusura
+è attiva, la protezione vacanze è abilitata per il gruppo,
+il gruppo non è disabilitato o in Solo monitoraggio e non esiste
+una forzatura manuale per l'unità.
+La scritta scompare al termine di tali condizioni e non dipende
+dalla sola corrispondenza del setpoint con la temperatura vacanze.
+La modifica è solo visuale: nessun comando Modbus o scheduler è alterato.
 
 ## Comandi manuali compatti — 1.2.21
 
