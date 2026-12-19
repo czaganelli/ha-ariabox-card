@@ -2,6 +2,13 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.2.25 — IN PREPARAZIONE (non pubblicata)
+
+- L'indicatore **Stby** ora descrive il mantenimento invernale durante la notte, il weekend e le chiusure, non più soltanto la modalità vacanze.
+- Aggiornati i tooltip dell'indicatore e del pulsante ON/OFF per mostrare «Stby mantenimento» e il motivo diagnostico restituito dallo Smart Scheduler 0.2.12.
+- Posizione, layout Mini/Compact/Estesa e comandi restano invariati; nessuna modifica a Modbus, entità o statistiche.
+- Da collaudare con Ariabox Current e Legacy prima del rilascio.
+
 ## 1.2.24 — 2026-12-19
 
 - Sostituito l'indicatore «Mantenimento» con **«Stby»** immediatamente prima di ON/OFF in Mini, Compact ed Estesa.
