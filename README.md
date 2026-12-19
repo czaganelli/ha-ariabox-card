@@ -2,9 +2,9 @@
 
 ![ARIABOX](logo.svg)
 
-Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.2.24**. Versione 1.2.25 in preparazione su ramo separato.
+Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.2.25**.
 
-## Stby per notte, weekend e chiusure — 1.2.25 in preparazione
+## Stby per notte, weekend e chiusure — 1.2.25
 
 La scritta **Stby** resta sulla stessa riga immediatamente prima
 di ON/OFF, ma ora identifica il mantenimento invernale quando
@@ -12,7 +12,7 @@ il calendario lavorativo è spento (notte e weekend), oltre a
 ferie e festività. Richiede Smart Scheduler 0.2.12+ per la nuova
 logica; i comandi e il layout della Card non cambiano.
 Il tooltip del pulsante ON/OFF riporta «Stby mantenimento» e
-l'eventuale motivo dell'assenza dell'indicatore. Non pubblicata.
+l'eventuale motivo dell'assenza dell'indicatore. 
 
 ## Nuovo indicatore Stby — 1.2.24
 
