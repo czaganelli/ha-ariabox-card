@@ -2,7 +2,7 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
-## 1.2.25 — IN PREPARAZIONE (non pubblicata)
+## 1.2.25 — 2026-12-19
 
 - L'indicatore **Stby** ora descrive il mantenimento invernale durante la notte, il weekend e le chiusure, non più soltanto la modalità vacanze.
 - Aggiornati i tooltip dell'indicatore e del pulsante ON/OFF per mostrare «Stby mantenimento» e il motivo diagnostico restituito dallo Smart Scheduler 0.2.12.
