@@ -25,7 +25,15 @@ class AriaboxCard extends HTMLElement {
   const states=Object.values(this._hass.states);
   const summary=states.find(s=>/^sensor\.ariabox_scheduler_.*_riepilogo$/.test(s.entity_id)&&
    Object.values(s.attributes.gruppi||{}).some(g=>(g.units||[]).includes(this.config.entity)));
-  if(!summary||summary.state!=='attivo'||summary.attributes.monitoraggio_generale===true||
+  if(!summary)return false;
+  // Scheduler 0.2.10+ publishes the definitive per-climate list.
+  // This includes Current and Legacy alike; retain a fallback for
+  // older Scheduler versions that do not expose this attribute yet.
+  if(Array.isArray(summary.attributes.mantenimento_unita)){
+   return summary.state==='attivo'&&
+    summary.attributes.mantenimento_unita.includes(this.config.entity);
+  }
+  if(summary.state!=='attivo'||summary.attributes.monitoraggio_generale===true||
      summary.attributes.stagione!=='heat'||summary.attributes.chiusura!==true||
      summary.attributes.blocco===true)return false;
   const group=Object.values(summary.attributes.gruppi||{}).find(g=>(g.units||[]).includes(this.config.entity));
