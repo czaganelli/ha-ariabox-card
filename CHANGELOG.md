@@ -2,6 +2,14 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.2.23 — 2026-12-19
+
+- **Mantenimento sulle Ariabox Current e Legacy:** la Card legge il nuovo elenco `mantenimento_unita` pubblicato dallo Smart Scheduler 0.2.10+, senza dipendere dal modello dell'integrazione.
+- Il testo compare prima di ON/OFF soltanto quando lo Scheduler indica che la protezione vacanze è attiva per quella specifica entità climate.
+- Compatibilità mantenuta con Smart Scheduler 0.2.9 tramite la precedente logica di lettura.
+- Nessun cambiamento a pulsanti, comandi climate/Modbus, entità o statistiche.
+- Da verificare in Home Assistant sui dispositivi Legacy e Current.
+
 ## 1.2.22 — 2026-12-19
 
 - **Mantenimento** mostrato subito a sinistra del pulsante ON/OFF nei tre layout quando la protezione vacanze dello Smart Scheduler è effettivamente applicabile alla macchina.
