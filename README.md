@@ -2,9 +2,11 @@
 
 ![ARIABOX](logo.svg)
 
-Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.2.26**.
+Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.2.27**.
 
-## Motivo di accensione — in preparazione
+## Motivo di accensione — 1.2.27
+
+Per il motivo di accensione aggiornare anche [Ariabox Smart Scheduler alla 0.2.16](https://github.com/czaganelli/ha-ariabox-smart-scheduler/releases/tag/0.2.16). Dopo il riavvio di Home Assistant ricaricare la pagina.
 
 Nella riga sotto i pulsanti delle modalità, la card mostra **Riscaldamento · Mantenimento**, **Riscaldamento · Anticipo**, **Riscaldamento · Normale** oppure **Riscaldamento · Manuale**. La dicitura identifica la gestione dello Scheduler. Il compressore può essere temporaneamente fermo anche con la macchina accesa.
 
