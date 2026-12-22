@@ -2,6 +2,12 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.2.27 — 2026-12-22
+
+- Motivo di accensione sotto i pulsanti delle modalità in Mini, Compact ed Esteso per Current e Legacy. Distinzione tra mantenimento, anticipo, funzionamento normale e forzatura manuale dello Scheduler.
+- Mantenuta la soglia sotto Stby e la compatibilità con gli Scheduler precedenti.
+- Per il motivo di accensione aggiornare anche [Ariabox Smart Scheduler alla 0.2.16](https://github.com/czaganelli/ha-ariabox-smart-scheduler/releases/tag/0.2.16). Dopo il riavvio di Home Assistant ricaricare la pagina.
+
 ## 1.2.26 — 2026-12-22
 
 - Sotto **Stby** compare la temperatura di mantenimento del gruppo con un decimale in tutti i layout.
