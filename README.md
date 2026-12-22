@@ -4,6 +4,14 @@
 
 Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.2.25**.
 
+## Temperatura sotto Stby — in preparazione
+
+Quando il mantenimento è attivo, la card mostra sotto **Stby** la soglia
+impostata nello Smart Scheduler per il gruppo dell’unità, ad esempio
+**10,5 °C**. Il valore può essere inferiore al setpoint minimo della macchina.
+Se lo Scheduler non comunica una temperatura valida, resta visibile solo **Stby**.
+La funzione è disponibile nei layout Mini, Compact ed Esteso senza modifiche allo YAML.
+
 ## Stby per notte, weekend e chiusure — 1.2.25
 
 La scritta **Stby** resta sulla stessa riga immediatamente prima
