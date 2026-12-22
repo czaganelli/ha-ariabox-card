@@ -2,6 +2,11 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## In preparazione
+
+- Motivo di accensione sotto i pulsanti delle modalità in Mini, Compact ed Esteso per Current e Legacy. Distinzione tra mantenimento, anticipo, funzionamento normale e forzatura manuale dello Scheduler.
+- Mantenuta la soglia sotto Stby e la compatibilità con gli Scheduler precedenti.
+
 ## 1.2.26 — 2026-12-22
 
 - Sotto **Stby** compare la temperatura di mantenimento del gruppo con un decimale in tutti i layout.
