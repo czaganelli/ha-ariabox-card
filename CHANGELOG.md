@@ -2,6 +2,10 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## In preparazione
+
+- Sotto **Stby** compare la temperatura di mantenimento del gruppo con un decimale in tutti i layout. I comandi e le soglie del climatizzatore restano invariati.
+
 ## 1.2.25 — 2026-12-19
 
 - L'indicatore **Stby** ora descrive il mantenimento invernale durante la notte, il weekend e le chiusure, non più soltanto la modalità vacanze.
