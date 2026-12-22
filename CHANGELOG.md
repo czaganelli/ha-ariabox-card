@@ -2,6 +2,12 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.3.0 — 2026-12-22
+
+- Le card aperte insieme condividono la richiesta in corso al registro delle entità sulla stessa connessione. Una lettura successiva può rilevare modifiche al registro.
+- Ogni card cerca una sola volta il riepilogo dello Scheduler per aggiornamento. Riutilizza gli identificativi dei sensori durante il disegno ed evita di modificare la pagina quando i dati visualizzati restano invariati.
+- Layout, indicazione Stby, comandi manuali e motivi di accensione restano disponibili. Dopo l’aggiornamento ricaricare la dashboard.
+
 ## 1.2.27 — 2026-12-22
 
 - Motivo di accensione sotto i pulsanti delle modalità in Mini, Compact ed Esteso per Current e Legacy. Distinzione tra mantenimento, anticipo, funzionamento normale e forzatura manuale dello Scheduler.
