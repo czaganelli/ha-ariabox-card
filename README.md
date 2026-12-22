@@ -2,9 +2,9 @@
 
 ![ARIABOX](logo.svg)
 
-Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.2.25**.
+Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.2.26**.
 
-## Temperatura sotto Stby — in preparazione
+## Temperatura sotto Stby — 1.2.26
 
 Quando il mantenimento è attivo, la card mostra sotto **Stby** la soglia
 impostata nello Smart Scheduler per il gruppo dell’unità, ad esempio
