@@ -4,6 +4,12 @@
 
 Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.2.26**.
 
+## Motivo di accensione — in preparazione
+
+Nella riga sotto i pulsanti delle modalità, la card mostra **Riscaldamento · Mantenimento**, **Riscaldamento · Anticipo**, **Riscaldamento · Normale** oppure **Riscaldamento · Manuale**. La dicitura identifica la gestione dello Scheduler. Il compressore può essere temporaneamente fermo anche con la macchina accesa.
+
+A macchina spenta con protezione abilitata restano **Stby** e la soglia. Il motivo di accensione richiede la versione dello Smart Scheduler con partenze individuali. Con le versioni precedenti la card conserva l’indicazione della modalità disponibile.
+
 ## Temperatura sotto Stby — 1.2.26
 
 Quando il mantenimento è attivo, la card mostra sotto **Stby** la soglia
