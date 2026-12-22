@@ -2,6 +2,12 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.2.26 — 2026-12-22
+
+- Sotto **Stby** compare la temperatura di mantenimento del gruppo con un decimale in tutti i layout.
+- Se il valore manca o non è valido, resta visibile solo **Stby**. I comandi e le soglie del climatizzatore restano invariati.
+- Dopo l’aggiornamento della card, ricaricare la pagina di Home Assistant. Non serve modificare lo YAML.
+
 ## 1.2.25 — 2026-12-19
 
 - L'indicatore **Stby** ora descrive il mantenimento invernale durante la notte, il weekend e le chiusure, non più soltanto la modalità vacanze.
