@@ -2,7 +2,13 @@
 
 ![ARIABOX](logo.svg)
 
-Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.2.27**.
+Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.3.0**.
+
+## Aggiornamenti della dashboard — 1.3.0
+
+Le card aperte insieme condividono il caricamento del registro delle entità. La scheda riutilizza le associazioni durante ogni aggiornamento e lascia i controlli al loro posto quando cambia un sensore estraneo. Le modifiche allo Scheduler, alle forzature e alle temperature continuano ad aggiornare i dati visualizzati.
+
+Dopo l’aggiornamento ricarica la dashboard. Puoi mantenere le card e la configurazione esistenti.
 
 ## Motivo di accensione — 1.2.27
 
