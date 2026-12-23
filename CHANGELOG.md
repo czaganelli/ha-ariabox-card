@@ -2,6 +2,12 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.3.1 — 2026-12-23
+
+- Tutti i layout mostrano la somma delle potenze disponibili e il numero di ventole che hanno risposto. Le letture di 0 W restano valide. Il sensore totale di Home Assistant rimane invariato.
+- Con Ariabox Modbus 0.6.1 il dettaglio mostra il tipo di allarme DDMP e i cinque episodi più recenti con orari, eventuale comando di reset e rientro.
+- La conferma del reset avverte che il motore può riavviarsi. Dopo l’aggiornamento ricaricare la dashboard.
+
 ## 1.3.0 — 2026-12-22
 
 - Le card aperte insieme condividono la richiesta in corso al registro delle entità sulla stessa connessione. Una lettura successiva può rilevare modifiche al registro.

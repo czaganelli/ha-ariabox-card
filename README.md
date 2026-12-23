@@ -2,7 +2,13 @@
 
 ![ARIABOX](logo.svg)
 
-Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.3.0**.
+Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.3.1**.
+
+## Ventole — 1.3.1
+
+In mini, compatta ed estesa la card somma le potenze disponibili. Per esempio, con 120 W, un valore non disponibile e 80 W, mostra **200 W · Parziale · 2/3**. Una lettura di 0 W è valida. Il totale del sensore Home Assistant resta invariato.
+
+Con Ariabox Modbus 0.6.1, il dettaglio riporta la descrizione dell’allarme DDMP e i cinque episodi più recenti. Gli orari indicano quando il driver ha rilevato l’allarme, il comando di reset e il rientro. Il reset può riavviare il motore. Prima di confermare verificare che la causa sia stata risolta.
 
 ## Aggiornamenti della dashboard — 1.3.0
 
