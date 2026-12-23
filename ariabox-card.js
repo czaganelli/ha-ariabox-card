@@ -87,8 +87,20 @@ class AriaboxCard extends HTMLElement {
   const phase=override?'manuale':summary?.state==='attivo'?detail?.fase:null;
   const source=({normale:'Normale',anticipo:'Anticipo',manuale:'Manuale',
    mantenimento:'Mantenimento',errore:'Comando non confermato',arresto:'Spegnimento in corso'})[phase];
-  if(!source)return esc(label);
-  return esc(label)+' · <strong class="operation '+esc(phase)+'">'+esc(source)+'</strong>';
+  const caption=source?esc(label)+' · <strong class="operation '+esc(phase)+'">'+esc(source)+'</strong>':esc(label);
+  if(mode!=='heat'||(phase&&phase!=='normale')||this.isLegacy()||this.config.driver==='samsung'||this.samsungPrefix())return caption;
+  return this.defrostActive()===true?caption+' · <strong class="operation defrost">Sbrinamento</strong>':caption;
+ }
+ defrostActive(){
+  const sensor=this.state('32018');
+  const registry=this._hass?.entities;
+  const device=registry?.[this.config.entity]?.device_id;
+  const source=registry?.[sensor?.entity_id]?.device_id;
+  if(device&&source&&source!==device)return null;
+  const value=sensor?.state;
+  if(value==='1'||value==='on')return true;
+  if(value==='0'||value==='off')return false;
+  return null;
  }
  schedulerStandbyReason(){
   const summary=this.schedulerSummary();
@@ -122,7 +134,7 @@ class AriaboxCard extends HTMLElement {
   ids?.set(k,id);
   return id;
  }
- lookupId(k){const suffix=this.config.entity.split('.')[1];const aliases={power:[`consumo_istantaneo_${suffix}`,`potenza_${suffix}`],energy:[`consumo_${suffix}`],pressure:[`pressione_${suffix}`],pressure_reset:[`reset_pressione_${suffix}`]};for(let i=1;i<=3;i++){aliases[`fan_${i}_3`]=[`ventola_${i}_${suffix}`];aliases[`fan_${i}_31`]=[`consumo_ventola_${i}_${suffix}`];aliases[`fan_${i}_10`]=[`allarme_1_ventola_${i}_${suffix}`];aliases[`fan_${i}_17`]=[`allarme_2_ventola_${i}_${suffix}`];aliases[`fan_${i}_reset`]=[`reset_ventola_${i}_${suffix}`];}const p=this.samsungPrefix();const map={power:'power',energy:'energy','32002':'compressor_frequency','32012':'high_pressure','32013':'low_pressure','32006':'outside_temperature','32005':'condensing_temperature','32007':'discharge_temperature','32009':'evaporating_temperature',ipm:'inverter_ipm_temperature',hours:'compressor_run_hours',current:'compressor_current',health:'health_status'};const binary={compressor:'compressor',communication:'communication_error',maintenance:'maintenance_required'};const indoor={fault:'fault',filter:'filter',scheduled:'scheduled'};const samsung=p&&(map[k]?'sensor.'+p+'_'+map[k]:binary[k]?'binary_sensor.'+p+'_'+binary[k]:indoor[k]?'binary_sensor.'+suffix+'_'+indoor[k]:k==='remote_lock'?'switch.'+suffix+'_remote_lock':null);return this.config[`${k}_entity`]||this.config.entities?.[k]||((this.config.driver==='samsung'||(!this.config.driver||this.config.driver==='auto')&&p)?samsung:null)||this.ids[k]||this.ids['legacy_'+k]||aliases[k]?.map(n=>((k.endsWith('_reset')||k==='pressure_reset')?'switch.':'sensor.')+n).find(n=>this._hass?.states[n]);}
+ lookupId(k){const suffix=this.config.entity.split('.')[1];const aliases={'32018':[`${suffix}_sbrinamento`],power:[`consumo_istantaneo_${suffix}`,`potenza_${suffix}`],energy:[`consumo_${suffix}`],pressure:[`pressione_${suffix}`],pressure_reset:[`reset_pressione_${suffix}`]};for(let i=1;i<=3;i++){aliases[`fan_${i}_3`]=[`ventola_${i}_${suffix}`];aliases[`fan_${i}_31`]=[`consumo_ventola_${i}_${suffix}`];aliases[`fan_${i}_10`]=[`allarme_1_ventola_${i}_${suffix}`];aliases[`fan_${i}_17`]=[`allarme_2_ventola_${i}_${suffix}`];aliases[`fan_${i}_reset`]=[`reset_ventola_${i}_${suffix}`];}const p=this.samsungPrefix();const map={power:'power',energy:'energy','32002':'compressor_frequency','32012':'high_pressure','32013':'low_pressure','32006':'outside_temperature','32005':'condensing_temperature','32007':'discharge_temperature','32009':'evaporating_temperature',ipm:'inverter_ipm_temperature',hours:'compressor_run_hours',current:'compressor_current',health:'health_status'};const binary={compressor:'compressor',communication:'communication_error',maintenance:'maintenance_required'};const indoor={fault:'fault',filter:'filter',scheduled:'scheduled'};const samsung=p&&(map[k]?'sensor.'+p+'_'+map[k]:binary[k]?'binary_sensor.'+p+'_'+binary[k]:indoor[k]?'binary_sensor.'+suffix+'_'+indoor[k]:k==='remote_lock'?'switch.'+suffix+'_remote_lock':null);return this.config[`${k}_entity`]||this.config.entities?.[k]||((this.config.driver==='samsung'||(!this.config.driver||this.config.driver==='auto')&&p)?samsung:null)||this.ids[k]||this.ids['legacy_'+k]||aliases[k]?.map(n=>((k.endsWith('_reset')||k==='pressure_reset')?'switch.':'sensor.')+n).find(n=>this._hass?.states[n]);}
  state(k){return this._hass?.states[this.entityId(k)];}
  fanPower(fans){
   const total=this.num('fan_total_power');
@@ -179,7 +191,7 @@ class AriaboxCard extends HTMLElement {
  energyValue(k){const s=this.state(k),n=this.num(k);if(n===null)return '—';const u=s.attributes.unit_of_measurement||'';return esc(Number(['W','Wh'].includes(u)?n/1000:n).toLocaleString('it-IT',{minimumFractionDigits:k==='power'?2:0,maximumFractionDigits:k==='power'?2:0})+' '+({W:'kW',Wh:'kWh'}[u]||u));}
  num(k){const s=this.state(k)?.state;return s==null||s===''||!Number.isFinite(Number(s))?null:Number(s);}
  val(k){const s=this.state(k);
- if(k==='32018'){const value=s?.state;return value==='1'?'Sì':value==='0'?'No':'—';}
+ if(k==='32018'){const active=this.defrostActive();return active===null?'—':active?'Sì':'No';}
  if(k==='last_defrost'){const value=s?.state;if(!value||['unknown','unavailable'].includes(value))return '—';const date=new Date(value);return Number.isNaN(date.getTime())?'—':esc(date.toLocaleString('it-IT',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}));}
  return s&&['binary_sensor','switch'].includes(s.entity_id.split('.')[0])?esc(s.state==='on'?'ON':s.state==='off'?'OFF':s.state):s&&k==='health'?esc(s.state):this.num(k)===null?'—':`${esc(['°C','°F'].includes(s.attributes.unit_of_measurement)?decimal(s.state):s.state)} ${esc(s.attributes.unit_of_measurement||'')}`;}
  status(keys){const ns=keys.map(k=>this.num(k));return ns.some(n=>n!==null&&n!==0)?'err':ns.some(n=>n===null)?'unknown':'ok';}
