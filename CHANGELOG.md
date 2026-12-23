@@ -2,6 +2,12 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.3.2 — 2026-12-23
+
+- Durante lo sbrinamento della singola macchina compare **Riscaldamento · Normale · Sbrinamento** nei layout mini, compatto ed esteso. Senza Scheduler compare **Riscaldamento · Sbrinamento**.
+- La dicitura segue il sensore attuale del registro 32018 e scompare al termine del ciclo o se il dato diventa indisponibile. La data dell’ultimo sbrinamento resta nel dettaglio. Le Legacy prive di sensore mantengono la dicitura abituale.
+- Ricaricare la dashboard dopo l’aggiornamento.
+
 ## 1.3.1 — 2026-12-23
 
 - Tutti i layout mostrano la somma delle potenze disponibili e il numero di ventole che hanno risposto. Le letture di 0 W restano valide. Il sensore totale di Home Assistant rimane invariato.

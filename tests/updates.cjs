@@ -133,3 +133,63 @@ test('DDMP alarm label is available automatically in the row and journal', () =>
  card.hass=h;
  assert.equal(html.split('Tensione del bus DC troppo bassa').length,2);
 });
+
+test('defrost follows the current unit and live sensor in every layout', async () => {
+  const unit=units[0],root='sensor.ariabox_scheduler_test_riepilogo';
+  const signal='sensor.ciclo_rinominato';
+  for(const layout of ['mini','compact','extended']){
+    const h=setup(),card=new Card();
+    const detail={fase:'normale',attivo:false,gruppo:'Test'};
+    h.states[root]={entity_id:root,state:'attivo',attributes:{
+      gruppi:{Test:{units}},mantenimento_dettaglio:{[unit]:detail}}};
+    h.callWS=async()=>{h.requests++;return [
+      {entity_id:unit, device_id:'first',unique_id:'a_climate'},
+      {entity_id:signal,device_id:'first',unique_id:'a_32018'},
+      {entity_id:'sensor.last',device_id:'first',unique_id:'a_last_defrost'},
+      {entity_id:'sensor.ariabox_02_sbrinamento',device_id:'second',unique_id:'b_32018'}];};
+    h.states[signal]={entity_id:signal,state:'0',attributes:{}};
+    for(const [id,value] of [['sensor.last','2026-12-23T09:00:00Z'],['sensor.ariabox_02_sbrinamento','1']]){
+      h.states[id]={entity_id:id,state:value,attributes:{}};
+    }
+    card.setConfig({entity:unit,layout});
+    card.hass=h;
+    await settle();
+    const caption=()=>html.match(/class="row mode-caption"><small>(.*?)<\/small>/)[1].replace(/<[^>]*>/g,'');
+    assert.equal(caption(),'Riscaldamento · Normale');
+    for(const state of ['1','0','1','unavailable','unknown','2','on','off']){
+      h.states[signal].state=state;
+      card.hass=h;
+      const active=state==='1'||state==='on';
+      assert.equal(caption(),'Riscaldamento · Normale'+(active?' · Sbrinamento':''));
+      assert.equal(card.val('32018'),active?'Sì':['0','off'].includes(state)?'No':'—');
+    }
+    h.states[signal].state='1';
+    for(const phase of ['mantenimento','anticipo','manuale','errore']){
+      detail.fase=phase;
+      card.hass=h;
+      assert.doesNotMatch(caption(),/Sbrinamento/);
+    }
+    delete h.states[root];card.hass=h;
+    assert.equal(caption(),'Riscaldamento · Sbrinamento');
+    for(const mode of ['off','cool','unavailable']){
+      h.states[unit].state=mode;card.hass=h;
+      assert.doesNotMatch(caption(),/Sbrinamento/);
+    }
+    h.states[unit].state='heat';delete h.states[signal];card.hass=h;
+    assert.equal(caption(),'Riscaldamento');
+    assert.equal(h.requests,1);
+  }
+});
+
+test('standard defrost name works without registry, skipped on Legacy and Samsung',()=>{
+  const h=setup(),sensor='sensor.ariabox_01_sbrinamento';
+  h.states[sensor]={entity_id:sensor,state:'1',attributes:{}};
+  for(const driver of ['ariabox','legacy','samsung']){
+    const card=new Card();
+    card.setConfig({entity:units[0],driver,layout:'compact'});
+    card.resolved=units[0];card.hass=h;
+    assert.equal(html.includes('class="operation defrost"'),driver==='ariabox');
+    card.hass={...h,entities:{[units[0]]:{device_id:'first'},[sensor]:{device_id:'other'}}};
+    assert.ok(!html.includes('class="operation defrost"'));
+  }
+});

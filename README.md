@@ -2,7 +2,11 @@
 
 ![ARIABOX](logo.svg)
 
-Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.3.1**.
+Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.3.2**.
+
+## Sbrinamento in corso — 1.3.2
+
+Nei layout mini, compatto ed esteso la riga sotto i pulsanti mostra **Riscaldamento · Normale · Sbrinamento** durante lo sbrinamento. Senza Scheduler mostra **Riscaldamento · Sbrinamento**. L’indicazione segue il sensore del registro 32018 della singola Ariabox e scompare quando il dato torna a zero o diventa indisponibile. La data dell’ultimo sbrinamento resta nel dettaglio.
 
 ## Ventole — 1.3.1
 
