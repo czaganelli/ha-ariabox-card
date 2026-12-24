@@ -2,7 +2,7 @@
 
 ![ARIABOX](logo.svg)
 
-Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.3.2**.
+Card Lovelace per controllo e monitoraggio climatico con interfaccia comune per Ariabox attuale, Legacy, Modbus nativo e Samsung. Versione pubblicata: **1.3.3**.
 
 ## Sbrinamento in corso — 1.3.2
 
@@ -107,10 +107,16 @@ Il conteggio alla rovescia è visualizzato in base alla scadenza
 salvata dallo Scheduler: può aggiornarsi alla successiva
 notifica di Home Assistant.
 
-Richiede lo Scheduler in controllo automatico e senza blocco
-energetico, chiusura o Solo monitoraggio; in tali condizioni
-il comando è disabilitato. La forzatura non è disponibile se
-non esiste il sensore di riepilogo dello Scheduler.
+Durante una chiusura o festività, se la macchina è in **Stby**, apri **Man.**,
+verifica il setpoint, scegli la durata e premi **Accendi**. Il comando riguarda
+solo quella macchina. Se necessario puoi alzare il setpoint dopo l’avvio.
+Alla scadenza o con **Termina** la macchina torna sotto il controllo dello
+Scheduler al ciclo successivo.
+
+L’avvio in chiusura richiede **Smart Scheduler 0.4.1** o successivo e
+l’autorizzazione per la singola macchina in Stby. La card mostra il motivo del blocco se la funzione
+non è disponibile. Restano validi il blocco energetico e **Solo monitoraggio**.
+In assenza del sensore di riepilogo dello Scheduler il pulsante non compare.
 
 ## Funzionalità
 - Layout Mini, Compact ed Estesa.

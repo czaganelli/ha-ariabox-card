@@ -2,6 +2,12 @@
 
 Storico cumulativo delle release pubblicate, dalla più recente. Le funzionalità pianificate non sono considerate pubblicate. Aggiornare questo stesso file a ogni release.
 
+## 1.3.3 — 2026-12-24
+
+- Con **Smart Scheduler 0.4.1** puoi premere **Man. → Accendi** sulla singola Ariabox in Stby anche durante una chiusura o festività. Puoi scegliere la durata e controllare il setpoint prima di avviare la macchina.
+- Il pulsante rimane disabilitato se lo Scheduler non autorizza la forzatura. La card mostra il motivo del blocco. Le altre Ariabox e i calendari restano invariati.
+- Aggiorna entrambi i componenti, riavvia Home Assistant e ricarica la dashboard.
+
 ## 1.3.2 — 2026-12-23
 
 - Durante lo sbrinamento della singola macchina compare **Riscaldamento · Normale · Sbrinamento** nei layout mini, compatto ed esteso. Senza Scheduler compare **Riscaldamento · Sbrinamento**.

@@ -193,3 +193,36 @@ test('standard defrost name works without registry, skipped on Legacy and Samsun
     assert.ok(!html.includes('class="operation defrost"'));
   }
 });
+
+test('Man. during a closure requires individual Stby permission from the Scheduler',async()=>{
+  for(const layout of ['compact','mini','extended'])for(const state of ['off','heat']){
+    const h=setup(),card=new Card(),unit=units[0],root='sensor.ariabox_scheduler_test_riepilogo';
+    const detail={attivo:true,fase:state==='off'?'stby':'mantenimento',gruppo:'Test'};
+    const attributes={chiusura:true,gruppi:{Test:{units}},mantenimento_dettaglio:{[unit]:detail}};
+    h.states[root]={entity_id:root,state:'attivo',attributes};
+    h.states[unit].state=state;
+    const calls=[];
+    h.callService=async(...args)=>calls.push(args);
+    card.setConfig({entity:unit,layout});card.resolved=unit;card.manualExpanded=true;
+    card.hass=h;
+    assert.match(html,/data-act="manual-start" disabled/);
+    detail.avvio_manuale_in_chiusura=true;
+    card.hass=h;
+    assert.doesNotMatch(html,/data-act="manual-start" disabled/);
+    assert.match(html,/Avvio della sola macchina a 19,0 °C/);
+    for(const [obj,key,value] of [[attributes,'blocco',true],[attributes.gruppi.Test,'monitor_only',true],
+        [attributes,'monitoraggio_generale',true],[detail,'attivo',false]]){
+      const old=obj[key];obj[key]=value;card.hass=h;
+      assert.match(html,/data-act="manual-start" disabled/);
+      await card.manualAction(true);
+      assert.equal(calls.length,0);
+      obj[key]=old;
+    }
+    card.hass=h;
+    await card.manualAction(true);
+    assert.deepEqual(calls,[['ariabox_scheduler','manual_start',{entity_id:unit,duration_minutes:120,temperature:19,from_standby:true}]]);
+    attributes.chiusura=false;
+    await card.manualAction(true);
+    assert.deepEqual(calls[1][2],{entity_id:unit,duration_minutes:120,temperature:19});
+  }
+});
